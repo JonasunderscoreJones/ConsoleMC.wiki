@@ -1,0 +1,1 @@
+The documentation is available at [docs.jonasjones.dev/consolemc](https://docs.jonasjones.dev/consolemc)
